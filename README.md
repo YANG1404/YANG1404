@@ -2,10 +2,11 @@
 
 ## Tech Stack
 
-- C# / Unity
-- C++
-- Meta XR SDK / Meta Quest 
-- Git / GitHub
+- Game&VR : C# / Unity / Meta SDK
+- FE : Vue.js / React
+- BE : JAVA / PostgreSQL
+- AI : Python / ML analysis / RAG / LangChain / Vector Embedding
+- ETC : Ontology / Node4j
 
 ## Game&VR Projects
 
