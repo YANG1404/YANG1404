@@ -1,10 +1,5 @@
 # Gyeonghwan Yang
 
-Tech to Experience 
-
-기술과 사람의 Interaction을 이해하고
-기술을 경험으로 연결하는 프로그래머
-
 ## Tech Stack
 
 - C# / Unity
@@ -12,14 +7,7 @@ Tech to Experience
 - Meta XR SDK / Meta Quest 
 - Git / GitHub
 
-## Interests
-
-- Game Programming
-- XR / VR Interaction
-- Player Experience / HCI
-- Game AI
-
-## Featured Projects
+## Game&VR Projects
 
 ### Magnetic Robots Factory
 Meta Quest 3 기반 VR 로봇 분류 게임
@@ -40,7 +28,7 @@ Meta Quest 3 기반 VR 로봇 분류 게임
 - Client Programmer
 - 2026 호남권역 대학연합 게임잼 최우수상
 
-[Repository](https://github.com/YANG1404/ZombieChess_main) | [Demo Video](https://youtu.be/wRdd250Olik)
+[Repository](https://github.com/junho1144/ZombieChess) | [Demo Video](https://youtu.be/wRdd250Olik)
 
 ### Text Legibility in Head-Fixed UI
 VR Head-Fixed UI의 텍스트 가독성 연구
@@ -48,18 +36,11 @@ VR Head-Fixed UI의 텍스트 가독성 연구
 - Unity / C#
 - Meta Quest 3
 - VR UI / HCI
+  
+[Repository01](https://github.com/YANG1404/Head-Fixed-Legibility-Project) 
+[Repository02](https://github.com/furio24/Head-Fixed-Legibility-Project) | [Demo Video](https://www.youtube.com/watch?v=KsfCg1Vtg4w)
 
-[Repository](https://github.com/YANG1404/Head-Fixed-Legibility-Project) | [Demo Video](https://www.youtube.com/watch?v=KsfCg1Vtg4w)
 
-
-### Conference-Tracker
-CS 주요 학회 일정 트래커
-
-- Next.js
-- Cloudflare Workers / Cloudflare D1 (SQLite)
-- Google Gemini API
-
-[Repository](https://github.com/YANG1404/Conference-Tracker) | [Site](https://conference-tracker.sgy5134.chatgpt.site/)
 
 ### Flappy Bird with LibGDX
 LibGDX 프레임 워크를 활용한 Flappy Bird 응용 게임
@@ -71,5 +52,44 @@ LibGDX 프레임 워크를 활용한 Flappy Bird 응용 게임
 [Repository](https://github.com/YANG1404/FlappyBird) | [Demo Video](https://www.youtube.com/watch?v=r4RytIKmgZc)
 
 
+## AI & Web Projects
 
+### AI 중고차 딜러 매입·재고 관리
+AI 기반 중고차 시세 측정 및 매입, 재고 관리 서비스
+
+[Repository](https://github.com/1000Pro-1997/SKALA_2_4_TEAM) 
+
+### Datch 다치
+AI기반 위험 공시 경보 
+
+[Repository](https://github.com/xxion30/disclosure-early-warning-agent) 
+
+### Conference-Tracker
+AI를 이용한 CS 주요 학회 일정 자동 수집 정리 프로젝트
+
+- Next.js
+- Cloudflare Workers / Cloudflare D1 (SQLite)
+- Google Gemini API
+
+[Repository](https://github.com/YANG1404/Conference-Tracker) | [Site](https://conference-tracker.sgy5134.chatgpt.site/)
+
+
+### ESGeasy
+AI 기반 기업 ESG 진단 및 개선 솔루션
+
+[Repository](https://github.com/YANG1404/ESGeasy)
+
+### 온톨로지 기반 AI Agent MAP
+사내 AI Agent를 온톨로지 기반으로 한눈에 사이트에서 표시
+
+[Repository](https://github.com/orgs/Odol-Todol/repositories)
+
+
+
+## DATA Analysis
+
+### Income Level Prediction System (Adult Census Income)
+인구통계학적 및 경제적 특성 데이터를 바탕으로 개인의 연간 소득 수준 예측 파이프라인 구성 
+
+[Repository](https://github.com/SKALA42/pythonTeamProject_Day2/tree/main)
 
